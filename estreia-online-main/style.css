@@ -1,0 +1,13 @@
+span{
+    color:cyan;
+    font-size: 50px;
+}
+div{
+    background-color: indigo;
+    width: 200px;
+}
+.div2{
+    background-color:fuchsia;
+    width: 200px;
+    color:darkmagenta;
+}
